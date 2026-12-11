@@ -1,0 +1,6 @@
+{
+  "name": "Dress to Impress Studio",
+  "description": "Estúdio 3D estilo Roblox com personalização de roupas, texturas e cortes, exportação para YouTube Kids 1920x1080 e Shorts 1080x1920, e criador de SEO e Thumbnails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
